@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 40px;
+  }
+  
+  .item-list {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+  }
+  
+  .item-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: white;
+    border-radius: 8px;
+  }
+  
+  .favorite-icon {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+  }
+  
+  .filled {
+    color: crimson;
+    transform: scale(1.2);
+  }
